@@ -1,0 +1,48 @@
+{
+  "id": "org.orbis.connector.netease-music",
+  "name": "网易云音乐",
+  "version": "1.2.0",
+  "apiVersion": "0.1",
+  "mediaType": "audio",
+  "entry": "index.js",
+  "languages": [
+    "zh-CN"
+  ],
+  "author": "Orbis Community",
+  "license": "MIT",
+  "description": "网易云音乐音频连接器：发现页含推荐（登录后每日推荐）、排行榜、分类歌单、新碟上架、新歌速递、私人 FM 与播客电台；支持搜索歌曲/专辑/歌手/歌单/电台、多音质播放、歌词、评论，以及扫码/网页/Cookie 登录、我喜欢的音乐与全部自建/收藏歌单和专辑管理。",
+  "features": [
+    "browse",
+    "filters",
+    "authorSearch",
+    "lyrics",
+    "comments",
+    "reviews",
+    "postReview",
+    "likeReview",
+    "account",
+    "library",
+    "bookshelf",
+    "removeFromLibrary",
+    "accountProfile",
+    "accountCollections",
+    "accountSync:favorite",
+    "itemActions",
+    "related",
+    "tags",
+    "tagSearch",
+    "chapterReviews",
+    "reviewSort",
+    "checkIn"
+  ],
+  "permissions": {
+    "network": {
+      "origins": [
+        "https://music.163.com",
+        "https://interfacepc.music.163.com",
+        "https://*.music.126.net",
+        "https://music.126.net"
+      ]
+    }
+  }
+}
